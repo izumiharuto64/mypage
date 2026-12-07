@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>いずみはるとのサイト</title>
+  <meta name="description" content="いずみはると、ゆっくりずみ【ゆっくり解説】のサイトです。">
+  <style>
+    :root {
+      --bg-color: #f6f8fa;
+      --surface-color: #ffffff;
+      --text-primary: #1f2328;
+      --text-secondary: #59636e;
+      --accent-color: #0969da;
+      --accent-hover: #0550ae;
+      --border-color: #d0d7de;
+      --card-hover-bg: #f3f6fa;
+      --shadow: 0 4px 16px rgba(31, 35, 40, 0.06);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-color: #0d1117;
+        --surface-color: #161b22;
+        --text-primary: #e6edf3;
+        --text-secondary: #8b949e;
+        --accent-color: #58a6ff;
+        --accent-hover: #79c0ff;
+        --border-color: #30363d;
+        --card-hover-bg: #1f242c;
+        --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", Meiryo, sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-primary);
+      line-height: 1.7;
+      padding: 2rem 1rem;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 720px;
+      background-color: var(--surface-color);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      padding: 2.5rem 2rem;
+      box-shadow: var(--shadow);
+    }
+
+    header {
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    h1 {
+      font-size: 1.85rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin-bottom: 0.5rem;
+    }
+
+    .lead {
+      color: var(--text-secondary);
+      font-size: 1rem;
+    }
+
+    section {
+      margin-bottom: 2rem;
+    }
+
+    section:last-of-type {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+      padding-left: 0.75rem;
+      border-left: 4px solid var(--accent-color);
+    }
+
+    .link-list {
+      list-style: none;
+      display: grid;
+      gap: 0.75rem;
+    }
+
+    .link-card {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+      padding: 0.9rem 1.1rem;
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      text-decoration: none;
+      color: inherit;
+      transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.12s ease;
+    }
+
+    .link-card:hover {
+      background-color: var(--card-hover-bg);
+      border-color: var(--accent-color);
+      transform: translateY(-1px);
+    }
+
+    .link-card:focus-visible {
+      outline: 2px solid var(--accent-color);
+      outline-offset: 2px;
+    }
+
+    .link-title {
+      font-weight: 600;
+      font-size: 1.02rem;
+      color: var(--text-primary);
+    }
+
+    .link-url {
+      font-size: 0.88rem;
+      color: var(--accent-color);
+      word-break: break-all;
+    }
+
+    .link-card:hover .link-url {
+      color: var(--accent-hover);
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 2rem;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+
+    @media (max-width: 480px) {
+      body {
+        padding: 1rem 0.75rem;
+      }
+
+      .container {
+        padding: 1.75rem 1.25rem;
+      }
+
+      h1 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>いずみはるとのサイト</h1>
+      <p class="lead">いずみはると、ゆっくりずみ【ゆっくり解説】のサイトです。</p>
+    </header>
+
+    <section aria-labelledby="section-sites">
+      <h2 id="section-sites">作ったサイト</h2>
+      <ul class="link-list">
+        <li>
+          <a class="link-card" href="https://rss.izuharu.f5.si" target="_blank" rel="noopener noreferrer">
+            <span class="link-title">MiRSS</span>
+            <span class="link-url">https://rss.izuharu.f5.si</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="section-sns">
+      <h2 id="section-sns">各種SNS</h2>
+      <ul class="link-list">
+        <li>
+          <a class="link-card" href="https://izumiharuto.fanbox.cc/" target="_blank" rel="noopener noreferrer">
+            <span class="link-title">pixivFANBOX</span>
+            <span class="link-url">https://izumiharuto.fanbox.cc/</span>
+          </a>
+        </li>
+        <li>
+          <a class="link-card" href="https://izumih.booth.pm/" target="_blank" rel="noopener noreferrer">
+            <span class="link-title">BOOTH</span>
+            <span class="link-url">https://izumih.booth.pm/</span>
+          </a>
+        </li>
+        <li>
+          <a class="link-card" href="https://www.youtube.com/channel/UCFpf4H1IuNCqXop4dhrTByA" target="_blank" rel="noopener noreferrer">
+            <span class="link-title">YouTube</span>
+            <span class="link-url">https://www.youtube.com/channel/UCFpf4H1IuNCqXop4dhrTByA</span>
+          </a>
+        </li>
+        <li>
+          <a class="link-card" href="https://misskey.io/@izumiharuto" target="_blank" rel="noopener noreferrer">
+            <span class="link-title">Misskey.io（いずみはると）</span>
+            <span class="link-url">https://misskey.io/@izumiharuto</span>
+          </a>
+        </li>
+        <li>
+          <a class="link-card" href="https://misskey.io/@yukkurizumi" target="_blank" rel="noopener noreferrer">
+            <span class="link-title">Misskey.io（ゆっくりずみ）</span>
+            <span class="link-url">https://misskey.io/@yukkurizumi</span>
+          </a>
+        </li>
+        <li>
+          <a class="link-card" href="https://github.com/izumiharuto" target="_blank" rel="noopener noreferrer">
+            <span class="link-title">GitHub</span>
+            <span class="link-url">https://github.com/izumiharuto</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; いずみはると</p>
+  </footer>
+</body>
+</html>
