@@ -1,6 +1,9 @@
 # いずみはるとのサイト
 いずみはると、ゆっくりずみ【ゆっくり解説】のサイトです。
 
+### 作ったサイト
+MiRSS https://rss.izuharu.f5.si
+
 ### 各種SNS
 pixivFANBOX https://izumiharuto.fanbox.cc/
 
